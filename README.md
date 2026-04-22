@@ -34,6 +34,3 @@ Aplicația simulează comportamentul unui sistem industrial de monitorizare și 
     ```bash
     npm run dev
     ```
-
-## 📝 Autor
-Creat pentru disciplina **Sisteme Automate de Instruite și Programare (SAIP)**.
